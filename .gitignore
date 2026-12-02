@@ -1,0 +1,11 @@
+bridges/.env
+bridges/credentials/
+__pycache__/
+*.pyc
+logs/
+reports/
+
+# Client requests can hold private details. Keep the folder, not the contents.
+inbox/*
+!inbox/README.md
+!inbox/.gitkeep
