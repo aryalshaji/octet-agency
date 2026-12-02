@@ -1,0 +1,40 @@
+name: Daily brief
+
+# Sends the Project Manager's daily brief from GitHub's servers, so no computer of yours has to stay on.
+# Setup: add the repository secrets listed in bridges/README.md (section 4).
+# 06:00 UTC is 08:00 in Riga in winter and 09:00 in summer.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch: # lets you run it by hand from the Actions tab to test it
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install -r bridges/requirements.txt
+
+      - name: Write the Google key from the secret
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          mkdir -p bridges/credentials
+          printf '%s' "$GOOGLE_SERVICE_ACCOUNT_JSON" > bridges/credentials/service_account.json
+
+      - name: Send the brief
+        env:
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+          GOOGLE_SERVICE_ACCOUNT_FILE: bridges/credentials/service_account.json
+          GOOGLE_SHEET_TAB: Log
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          BRIEF_FROM: ${{ secrets.SMTP_USER }}
+          BRIEF_TO: ${{ secrets.BRIEF_TO }}
+        run: python bridges/send_daily_brief.py
