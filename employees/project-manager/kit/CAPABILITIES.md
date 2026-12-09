@@ -911,3 +911,5 @@ What actually holds the line is checked at the end of every single run: nothing 
 Format: one line per correction, newest at the top, `YYYY-MM-DD: what was wrong, what to do instead.`
 
 This is where your probe result goes when it disagrees with a table above. Your machine is the authority on your machine. Every routine reads this section at the top of every run, and a line here outranks anything in sections 3 to 6.
+
+2026-12-09: Claude Code CLI on Linux (GitHub Codespace): the 9.2a line ran a full routine by hand. cos-fleet-reconcile finished ok through run/cos-fleet-reconcile.sh, which uses claude -p with --permission-mode acceptEdits, an --allowedTools list (Read, Glob, Grep, Bash for node, date, ls, wc, cat, mkdir, mv, cp) and stdin from /dev/null. No cron here, so nothing is scheduled yet. Scheduled execution: not yet verified.
