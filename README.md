@@ -1,6 +1,6 @@
 # Octet: AI software development agency
 
-Course assignment: Design & Deploy an Autonomous AI Agency (Ken Aldrin, Riga Nordic University, group 4220z).
+Course assignment: Design & Deploy an Autonomous AI Agency (Aryal Shaji, Riga Nordic University, group 4230).
 
 Eight AI employees, set up from the [ai-employees](https://github.com/markfulton/ai-employees) repository, take a client brief to a tested, deployed and documented release. Each employee logs every task to a Google Sheet. The Project Manager (Chief of Staff) audits the other seven and emails a daily brief.
 
