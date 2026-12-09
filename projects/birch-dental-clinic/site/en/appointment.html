@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request an appointment | Birch Dental Clinic</title>
+  <meta name="description" content="Request an appointment at Birch Dental Clinic. We reply by email to confirm a time.">
+  <link rel="alternate" hreflang="lv" href="../pieraksts.html">
+  <link rel="alternate" hreflang="en" href="appointment.html">
+  <link rel="alternate" hreflang="x-default" href="../pieraksts.html">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html">Birch Dental Clinic</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services and prices</a></li>
+          <li><a href="visit.html">Visit us</a></li>
+          <li><a href="appointment.html" aria-current="page">Appointment</a></li>
+        </ul>
+      </nav>
+      <a class="lang" href="../pieraksts.html" hreflang="lv" lang="lv" aria-label="Pārslēgt uz latviešu valodu">Latviešu</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <h1 id="page-title">Request an appointment</h1>
+    <p class="lede">Fill in the form and we will reply by email. <strong>This is a request, not a confirmed booking.</strong> We will confirm your appointment time by email.</p>
+
+    <!-- Form action is a placeholder until the owner and client choose the form service
+         (EU data storage preferred) and the inbox that receives requests. -->
+    <form class="card form" action="[CLIENT TO CONFIRM: form service URL]" method="post">
+      <div class="field">
+        <label for="name">Full name <span class="req" aria-hidden="true">*</span><span class="sr">(required)</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email <span class="req" aria-hidden="true">*</span><span class="sr">(required)</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="message">Message <span class="req" aria-hidden="true">*</span><span class="sr">(required)</span></label>
+        <p class="help" id="message-help">Please tell us which day and time would suit you.</p>
+        <textarea id="message" name="message" rows="5" aria-describedby="message-help form-note" required></textarea>
+      </div>
+      <p class="note" id="form-note">Please do not include any medical details. We will reply by email to confirm a time.</p>
+      <p class="small">Your details are used only to reply to this request. <span class="tbc">[CLIENT TO CONFIRM]</span></p>
+      <button type="submit">Send request</button>
+    </form>
+
+    <section aria-labelledby="other-ways">
+      <h2 id="other-ways">Prefer to get in touch another way?</h2>
+      <p>Call us on <span class="tbc">[CLIENT TO CONFIRM]</span> or email <span class="tbc">[CLIENT TO CONFIRM]</span>.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p class="foot-name">Birch Dental Clinic</p>
+      <dl class="facts">
+        <dt>Address</dt><dd><span class="tbc">[CLIENT TO CONFIRM]</span>, Riga</dd>
+        <dt>Phone</dt><dd><span class="tbc">[CLIENT TO CONFIRM]</span></dd>
+        <dt>Email</dt><dd><span class="tbc">[CLIENT TO CONFIRM]</span></dd>
+        <dt>Opening hours</dt><dd><span class="tbc">[CLIENT TO CONFIRM]</span></dd>
+      </dl>
+    </div>
+  </footer>
+</body>
+</html>
