@@ -15,6 +15,6 @@ Written by: DevOps & Security Engineer. Read by: the owner, Technical Writer & D
 - [ ] Test report verdict is Pass
 - [ ] Every [CLIENT TO CONFIRM] placeholder is resolved
 - [ ] Domain and HTTPS ready
-- [ ] The owner has approved going live
+- [ ] The payment has arrived and the owner has marked stage 6 `Done`
 
 Status: this stage stays `Needs approval` until the owner approves.

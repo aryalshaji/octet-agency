@@ -1,7 +1,7 @@
 # {{CLIENT}}: project status
 
 Opened: {{DATE}}
-Owner approval needed for: sending the quote, going live, and sending anything to the client.
+Owner approval needed for: the final handover, after the payment has arrived. Nothing else.
 
 | Stage | Owner | State | Updated | Notes |
 | --- | --- | --- | --- | --- |
@@ -9,5 +9,5 @@ Owner approval needed for: sending the quote, going live, and sending anything t
 | 2 Spec | Solutions Architect | Not started | | |
 | 3 Build | Frontend / Full-Stack Developer | Not started | | |
 | 4 Test | QA & Test Engineer | Not started | | |
-| 5 Deploy | DevOps & Security Engineer | Not started | | |
-| 6 Client update | Technical Writer & Designer | Not started | | |
+| 5 Deploy prep | DevOps & Security Engineer | Not started | | |
+| 6 Handover | Technical Writer & Designer | Not started | | |

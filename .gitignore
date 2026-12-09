@@ -9,3 +9,7 @@ reports/
 inbox/*
 !inbox/README.md
 !inbox/.gitkeep
+
+# Leads found on public pages and the proposals drafted for them
+leads.md
+leads-review.md

@@ -8,6 +8,7 @@ Two small Python scripts connect the eight employees to a Google Sheet and your 
 | `send_daily_brief.py` | The Project Manager, once a day | Reads the last 24 hours of the log and emails a scannable brief |
 | `seed_demo_log.py` | You, for testing | Writes sample rows to a local CSV so you can preview the brief offline. Use `--scenario cafe` to match the sample project |
 | `new_project.py` | The Business Development Executive | Copies `projects/_template` to a new client folder and logs it. With `--request inbox/<file>` it also saves the client's message into the project and moves the original to `inbox/processed/` |
+| `build_client_page.py` | Every employee, after it updates `STATUS.md` | Makes or refreshes the client's project page in `docs/clients/`: progress in plain words, a DEMO copy of `site/`, "what we still need", and a feedback box. Needs `PUBLIC_CONTACT_EMAIL` in `bridges/.env` |
 | `projects.py` | Every employee, and the brief script | Reads each `projects/*/STATUS.md` and prints each project's current stage |
 | `check_site.py` | The Frontend developer and QA | Checks a site folder: page structure, links, labels, sensitive fields, secrets, third-party requests, and (with Chrome) scrolling, console errors and text contrast at 390 and 1280 px. Exits 1 on any Fail. Needs `pip install playwright` and a Chrome or Chromium for the browser checks; without them those checks show Skipped |
 

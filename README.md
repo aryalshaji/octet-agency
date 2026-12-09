@@ -26,6 +26,7 @@ Eight AI employees, set up from the [ai-employees](https://github.com/markfulton
 | `employees/RUNNING.md` | How to run one employee by hand, how to schedule them, and how to start your first project |
 | `employees/WORKFLOW.md` | How a client project moves through the six stages, who writes what, and where you approve |
 | `employees/LOGGING.md` | The line every routine must end with so its task reaches the Sheet |
+| `docs/` | Client project pages and their demos, published with GitHub Pages |
 | `inbox/` | Drop a client's request here as a text file. The Business Development Executive picks it up |
 | `projects/_template/` | The folder every new client project starts from |
 | `projects/maple-lane-cafe/` | A worked example for a fictional café, with a working site and real test results |
@@ -42,11 +43,14 @@ This needs no Google account. It writes `reports/brief-<date>.html`, a preview o
 
 ## Taking on a client
 
-1. Save the client's message as `inbox/<client>.md`.
-2. Run the Business Development Executive's routine (`employees/RUNNING.md` shows how). It opens `projects/<client>/`, writes the brief, a quote draft and a reply draft, and stops for your approval.
-3. Send the quote yourself. When the client agrees, set stage 1 to `Done` in `STATUS.md`.
-4. The next employees pick up their stages one after another. Failed tests go back to the developer. You approve at stages 1, 5 and 6.
-5. Every morning the Project Manager emails you what happened and which project is at which stage.
+1. The Business Development Executive looks for small local businesses on public pages and drafts a proposal for each (`leads-review.md`). You send the proposals yourself.
+2. A business that likes a proposal writes to you through the Contact us page. Save the message as `inbox/<client>.md`.
+3. Run the Business Development Executive's routine (`employees/RUNNING.md` shows how). It opens `projects/<client>/`, writes the brief and a reply draft, and creates the client's project page. Send the reply, with the page link, yourself.
+4. The next employees pick up their stages one after another. The client opens their project page, sees a demo with a DEMO banner, and sends feedback by email. Save it as `projects/<client>/feedback/01.md`. The Frontend developer applies it and QA tests again.
+5. When the client is happy, they pay you directly. **This is your one approval:** when the money has arrived, set stage 6 to `Done` and send the final website and the handover message.
+6. Every morning the Project Manager emails you what happened and which project is at which stage. A project at stage 6 `Needs approval` is waiting for payment.
+
+Client pages are written to `docs/clients/<project-code>/` and published with GitHub Pages (Settings, Pages, branch `main`, folder `/docs`). The repository is public, so use it for fictional or demo clients only. For a real client, use a private repository.
 
 `python bridges/check_site.py projects/<client>/site` checks any site for structure, links, labels, secrets, third-party requests, scrolling and contrast. It exits with an error if anything fails.
 

@@ -33,5 +33,5 @@ The kit-based employees may bring their own scheduled routines. Use whichever yo
 ## Your first project
 1. Run the employees one at a time, in stage order, and read each file they write.
 2. Fix or reject anything wrong by editing the file or setting the stage to `Blocked` with a note.
-3. At each gate (quote, go-live, client update) you do the real-world step yourself, then set the stage's State to `Done` in `STATUS.md`.
+3. The only approval is the handover. When the client's payment has arrived, set stage 6 to `Done` in `STATUS.md` and send the final website. You also send the proposals the Business Development Executive drafts, and save each client's emails in `inbox/` or `projects/<slug>/feedback/`.
 4. When you trust an employee's output, let its schedule run it without you.
